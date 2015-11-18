@@ -6,6 +6,8 @@ Welcome to the MyCodeLab wiki!
 
 **Insufficient permission for adding an object to repository database**
 
+If you have trouble to clone or push your project like following:
+ 
     username@my.server.name:~/GIT/project$ git push
     Counting objects: 14, done.
     Delta compression using up to 2 threads.
@@ -18,6 +20,11 @@ Welcome to the MyCodeLab wiki!
     To git@my.server.name:/opt/git/project.git/
      ! [remote rejected] master -> master (unpacker error)
     error: failed to push some refs to 'git@my.server.name:/opt/git/project.git/'
+
+Then it's because your have wrong user and group permissions on your Git servers file-system. The git repository has to be owned by the user and also his group. For example change the repository to be owned 
+and grouped by git: 
+
+    sudo chown -R git:/opt/git/project.git/
 
 ### GIT client
 #### Branch
