@@ -111,6 +111,7 @@ Merge without commit, diff partially
 #### Miscellaneous
 
 **Stash**
+
     $ git stash
     Saved working directory and index state WIP on lumia-camera-integration: 1955efd
      Nar (150714.2) lumia-camera-integration
@@ -118,13 +119,17 @@ Merge without commit, diff partially
 
     $ git stash drop
     Dropped refs/stash@{0} (af8e52107299a8829a1c0389223fad0f98d9a707)
+
 **Amend** the commit message
+
     $ git commit --amend -m "New commit message"
 
 then sync to remote
+
     $git push <remote> <branch> --force
 
 **One line log**
+
     $ git log --pretty=oneline
     b66167761f99f0dd3e5097bd6be5b6b90b91a115 correct rate reaches 95.86%
     12a53bad6b16174ab1ffc7454af1151b340c5c8b d3dgesture - spaces clean
