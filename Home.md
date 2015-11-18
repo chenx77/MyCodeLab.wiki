@@ -160,3 +160,24 @@ Use https can avoid username
 **Patch**
 
     $ patch -p5 < bug.patch
+
+### Apache
+
+**Keep it running**
+
+    C:\Program Files (x86)\Apache Group\Apache2\bin>apache -k start
+
+Or any one of following:
+
+    -k start: tell Apache to start
+    -k restart: tell running Apache to do a graceful restart
+    -k stop|shutdown: tell running Apache to shutdown
+    -k install: install an Apache service
+    -k config: change startup Options of an Apache service
+    -k uninstall: uninstall an Apache service 
+
+If Apache2 alone doesn't work, try utilize Apache24, that may start some other service behind:
+
+    C:\Program Files (x86)\Apache Group\Apache2\bin>apache -k shutdown
+    C:\Program Files (x86)\Apache Group\Apache24\bin>httpd -k start
+    C:\Program Files (x86)\Apache Group\Apache2\bin>apache -k start
