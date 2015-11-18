@@ -67,3 +67,43 @@ Merge without commit, diff partially
       {local}: modified
       {remote}: modified
     Hit return to start merge resolution tool (opendiff):
+
+#### Tag
+
+**List** tags with messages
+
+    $ git tag [-l] -n
+
+**Add** a new tag
+
+    $ git tag -a v1.2 -m 'version 1.2' [<commit checksum (or part of it) if tag later, like:> 9fceb02]
+
+**Amend** an old tag message
+
+    $ git tag <tag name> -f -m '<new message>'
+
+**Delete** a remote tag
+
+    $ git tag -d v0.5
+    $ git push origin :refs/tags/v0.5
+
+Describe tag with commits since last tag
+
+    $ git describe [--tags --long]
+
+    v2.5-0-deadbeef
+    ^    ^ ^
+    |    | |
+    |    | SHA of HEAD
+    |    number of commits since last tag
+    last tag
+
+Sharing tags
+
+    $ git push origin v0.65
+    Counting objects: 50, done.
+    Compressing objects: 100% (38/38), done.
+    Writing objects: 100% (44/44), 4.56 KiB, done.
+    Total 44 (delta 18), reused 8 (delta 1)
+    To git@xxx.com:yyyyyyyy/zzzzzz.git
+    * [new tag]         v0.65 -> v0.65
