@@ -8,7 +8,7 @@ Welcome to the MyCodeLab wiki!
 
 If you have trouble to clone or push your project like following:
  
-    username@my.server.name:~/GIT/project$ git push
+    user@my.server.name:~/GIT/project$ git push
     ......
     Total 14 (delta 0), reused 0 (delta 0)
     remote: error: insufficient permission for adding an object to repository database ./objects
@@ -18,10 +18,20 @@ If you have trouble to clone or push your project like following:
      ! [remote rejected] master -> master (unpacker error)
     error: failed to push some refs to 'git@my.server.name:/opt/git/project.git/'
 
-Then it's because your have wrong user and group permissions on your Git servers file-system. The git repository has to be owned by the user and also his group. For example change the repository to be owned 
-and grouped by git: 
+Then it's because your have wrong user and group permissions on your Git servers file-system, like: 
+
+    user@my.server.name:/opt/git/project.git$ ls -l
+    total 32
+    ......
+    drwxr-xr-x 4 root root 4096 Nov 17 12:26 objects
+
+The git repository has to be owned by the user and also his group. For example change the repository to be owned and grouped by git: 
 
     sudo chown -R git:/opt/git/project.git/
+
+You should get:
+
+    drwxr-sr-x 4 git git 4096 Nov 18 16:17 objects
 
 ### GIT client
 #### Branch
