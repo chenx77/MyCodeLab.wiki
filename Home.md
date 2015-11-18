@@ -107,3 +107,56 @@ Merge without commit, diff partially
     Total 44 (delta 18), reused 8 (delta 1)
     To git@xxx.com:yyyyyyyy/zzzzzz.git
     * [new tag]         v0.65 -> v0.65
+
+#### Miscellaneous
+
+**Stash**
+
+    $ git stash
+    Saved working directory and index state WIP on lumia-camera-integration: 1955efd
+     Nar (150714.2) lumia-camera-integration
+    HEAD is now at 1955efd Nar (150714.2) lumia-camera-integration
+
+    $ git stash drop
+    Dropped refs/stash@{0} (af8e52107299a8829a1c0389223fad0f98d9a707)
+
+**Amend** the commit message
+
+    $ git commit --amend -m "New commit message"
+
+then sync to remote
+
+    $git push <remote> <branch> --force
+
+One line log
+
+    $ git log --pretty=oneline
+    b66167761f99f0dd3e5097bd6be5b6b90b91a115 correct rate reaches 95.86%
+    12a53bad6b16174ab1ffc7454af1151b340c5c8b d3dgesture - spaces clean
+    ...
+
+**Rebase** has to be after commit
+
+    $ git commit 
+    $ git pull --rebase
+
+**Clone** without username/password
+
+Use ssh instead http, we can avoid giving username/password during push/pull. But of cause you have to have your .ssh/id_rsa.pub, .ssh/id_rsa and .ssh/known_hosts in place.
+
+    $ git clone ssh://snc@source.nokia.com/esp-asw-nwp/git/<repository>
+
+Use https can avoid username
+
+    $ git clone https://myusername@source.nokia.com/esp-asw-nwp/git/<repository>
+
+Check git settings
+
+    $ git config --list
+    ...
+    remote.origin.url=ssh://snc@source.nokia.com/<repository>/git/<repository>
+    ...
+
+Patch
+
+    $ patch -p5 < bug.patch
