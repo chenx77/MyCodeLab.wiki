@@ -4,6 +4,14 @@ Welcome to the MyCodeLab wiki!
 
 **SSH service**
 
+SSH service should be running if your want git server to work. This can be checked by running __service__ as below:
+
+    user@my.server.name:~/GIT/project$ service --status-all
+    ......
+     [ - ]  ssh
+
+Otherwise start SSH daemon as following:
+
 **Insufficient permission for adding an object to repository database**
 
 If you have trouble to clone or push your project like following:
