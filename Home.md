@@ -21,7 +21,6 @@ If you have trouble to clone or push your project like following:
 Then it's because your have wrong user and group permissions on your Git servers file-system, like: 
 
     user@my.server.name:/opt/git/project.git$ ls -l
-    total 32
     ......
     drwxr-xr-x 4 root root 4096 Nov 17 12:26 objects
 
@@ -31,6 +30,8 @@ The git repository has to be owned by the user and also his group. For example c
 
 You should get:
 
+    user@my.server.name:/opt/git/project.git$ ls -l
+    ......
     drwxr-sr-x 4 git git 4096 Nov 18 16:17 objects
 
 ### GIT client
