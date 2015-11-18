@@ -182,6 +182,10 @@ If Apache2 alone doesn't work, try utilize Apache24, that may start some other s
     C:\Program Files (x86)\Apache Group\Apache24\bin>httpd -k start
     C:\Program Files (x86)\Apache Group\Apache2\bin>apache -k start
 
+### Picture paths on Windows phone
+
+"C:\Data\Users\PUBLIC\Pictures\Camera Roll"
+
 <pre>Windows Phone
 &#9500;&#9472;&#9472;&#9472;C:.
 &#9474;   &#9492;&#9472;&#9472;&#9472;Data
