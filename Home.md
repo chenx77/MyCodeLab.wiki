@@ -1,6 +1,11 @@
 Welcome to the MyCodeLab wiki!
 ## Tips of Working Day 
-### GIT favorite commands
+### GIT server
+
+**SSH service**
+**Repository *.git**
+
+### GIT client
 #### Branch
 
 **Rename** a remote branch as following won't work:
