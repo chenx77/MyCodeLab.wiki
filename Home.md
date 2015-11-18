@@ -9,10 +9,7 @@ Welcome to the MyCodeLab wiki!
 If you have trouble to clone or push your project like following:
  
     username@my.server.name:~/GIT/project$ git push
-    Counting objects: 14, done.
-    Delta compression using up to 2 threads.
-    Compressing objects: 100% (11/11), done.
-    Writing objects: 100% (14/14), 2.68 KiB | 0 bytes/s, done.
+    ......
     Total 14 (delta 0), reused 0 (delta 0)
     remote: error: insufficient permission for adding an object to repository database ./objects
     remote: fatal: failed to write object
