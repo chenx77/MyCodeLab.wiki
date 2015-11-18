@@ -3,11 +3,11 @@ Welcome to the MyCodeLab wiki!
 ### GIT favorite commands
 #### Branch
 
-Rename a remote branch as following won't work:
+**Rename** a remote branch as following won't work:
 
-$ git branch -rm remotes/origin/branchA remotes/origin/branchB
-error: refname refs/heads/remotes/origin/branchA not found
-fatal: Branch rename failed
+    $ git branch -rm remotes/origin/branchA remotes/origin/branchB
+    error: refname refs/heads/remotes/origin/branchA not found
+    fatal: Branch rename failed
 
 Instead here is a two step operation. First you push the old branch into its new name, and then you remove the old branch. It can be done with these commands:
 
