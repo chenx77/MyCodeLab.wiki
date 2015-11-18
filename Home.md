@@ -1,7 +1,7 @@
 Welcome to the MyCodeLab wiki!
 ## Tips of Working Day 
 ### GIT favorite commands
-Branch
+#### Branch
 
 Rename a remote branch as following won't work:
 
