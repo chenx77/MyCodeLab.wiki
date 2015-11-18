@@ -10,7 +10,7 @@ SSH service should be running if your want git server to work. This can be check
     ......
      [ - ]  ssh
 
-Otherwise start SSH daemon as following:
+Otherwise start SSH daemon as following: [instr](https://help.ubuntu.com/community/SSH/OpenSSH/Configuring)
 
 **Insufficient permission for adding an object to repository database**
 
