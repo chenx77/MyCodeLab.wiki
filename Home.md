@@ -14,19 +14,19 @@ Instead here is a two step operation. First you push the old branch into its new
     $ git push origin origin/branchA:refs/heads/branchB
     $ git push origin :branchA
 
-Create a new branch
+**Create** a new branch
 
     $ git branch branch-name
 
-Check out (= switched to) a branch
+**Check** out (= switched to) a branch
 
     $ git checkout branch-name
 
-Switched to a new branch
+**Switched to a new** branch
 
     $ git checkout -b branch-name
 
-Merge my_branch into master
+**Merge** my_branch into master
 
     $ git checkout master
     $ git merge my_branch
@@ -52,18 +52,18 @@ Merge without commit, diff partially
     $ git merge --abort
     $ git diff --staged >diff.txt
 
-Delete old merged branch
+**Delete** old merged branch
 
     $ git branch -d the_remote_branch
     $ git push origin :the_remote_branch
 
-Launch graphic mergetool helping to solve conficts
+**Launch graphic mergetool** helping to solve conficts
 
     $ git mergetool
     merge tool candidates: kdiff3 tkdiff xxdiff meld gvimdiff opendiff emerge vimdiff
     Merging the files: changelog.txt
 
-Normal merge conflict for 'changelog.txt':
-  {local}: modified
-  {remote}: modified
-Hit return to start merge resolution tool (opendiff):
+    Normal merge conflict for 'changelog.txt':
+      {local}: modified
+      {remote}: modified
+    Hit return to start merge resolution tool (opendiff):
