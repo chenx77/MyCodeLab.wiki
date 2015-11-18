@@ -87,7 +87,7 @@ Merge without commit, diff partially
     $ git tag -d v0.5
     $ git push origin :refs/tags/v0.5
 
-Describe tag with commits since last tag
+**Describe** tag with commits since last tag
 
     $ git describe [--tags --long]
 
@@ -98,7 +98,7 @@ Describe tag with commits since last tag
     |    number of commits since last tag
     last tag
 
-Sharing tags
+**Sharing** tags
 
     $ git push origin v0.65
     Counting objects: 50, done.
