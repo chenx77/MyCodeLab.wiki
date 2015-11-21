@@ -8,9 +8,9 @@ Welcome to the MyCodeLab wiki!
 2. Install Grunt CLI <br/>
     $ npm install -g grunt-cli uglify-js
 3. Work html2canvas with Grunt<br/>  
-* Change to the project's root directory.
-* Install project dependencies with npm install.
-* Run Grunt with grunt.
+   * Change to the project's root directory.
+   * Install project dependencies with npm install.
+   * Run Grunt with grunt.
 $ ~/GIT/html2canvas$ npm install
 
 ### GIT server
