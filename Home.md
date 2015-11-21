@@ -1,5 +1,11 @@
 Welcome to the MyCodeLab wiki!
 ## Tips of Working Day 
+
+### Screenshot with javaScript
+
+1. Install **html2canvas**
+2. Install **grunt**
+
 ### GIT server
 
 **SSH service**
