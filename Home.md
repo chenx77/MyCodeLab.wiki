@@ -2,7 +2,8 @@ Welcome to the MyCodeLab wiki!
 ## Tips of Working Day 
 
 ### Screenshot with javaScript
-
+0. Install npm (package manager for Node.js)
+   <pre>my_machine:~$sudo apt-get install npm</pre>
 1. Install html2canvas
    <pre>my_machine:~/GIT$ git clone --recursive git://github.com/niklasvh/html2canvas.git</pre>
 2. Install Grunt CLI
