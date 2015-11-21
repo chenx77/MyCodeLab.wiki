@@ -3,12 +3,15 @@ Welcome to the MyCodeLab wiki!
 
 ### Screenshot with javaScript
 
-1. Install **html2canvas**
-
+1. Install html2canvas <br/>
     $ git clone --recursive git://github.com/niklasvh/html2canvas.git
-2. Install **grunt**
-
+2. Install Grunt CLI <br/>
     $ npm install -g grunt-cli uglify-js
+3. Work html2canvas with Grunt<br/>  
+* Change to the project's root directory.
+* Install project dependencies with npm install.
+* Run Grunt with grunt.
+$ ~/GIT/html2canvas$ npm install
 
 ### GIT server
 
