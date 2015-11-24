@@ -14,6 +14,9 @@ Welcome to the MyCodeLab wiki!
    my_machine:~/my_working_directory/opencv-3.0.0$ make 
    </pre>
 
+3. Install to system<pre>
+      my_machine:~/my_working_directory/opencv-3.0.0$ sudo make install</pre>
+
 ### Screenshot with javaScript
 1. Install npm (package manager for Node.js)
    <pre>my_machine:~$sudo apt-get install npm</pre>
