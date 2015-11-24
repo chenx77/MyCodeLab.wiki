@@ -2,7 +2,10 @@ Welcome to the MyCodeLab wiki!
 ## Tips of Working Day 
 
 ### OpenCV on Linux
-1. 
+1. Get OpenCV by either
+   * Download from OpenCV [[Installation in Linux][http://sourceforge.net/projects/opencvlibrary/?source=typ_redirect]], or
+   * 
+
 ### Screenshot with javaScript
 1. Install npm (package manager for Node.js)
    <pre>my_machine:~$sudo apt-get install npm</pre>
