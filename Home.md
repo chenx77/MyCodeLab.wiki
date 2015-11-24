@@ -3,7 +3,7 @@ Welcome to the MyCodeLab wiki!
 
 ### OpenCV on Linux
 1. Get OpenCV by either
-   * Download from OpenCV [[Installation in Linux][http://sourceforge.net/projects/opencvlibrary/?source=typ_redirect]], or
+   * Download from OpenCV [Installation in Linux ](http://sourceforge.net/projects/opencvlibrary/?source=typ_redirect), or
    * 
 
 ### Screenshot with javaScript
