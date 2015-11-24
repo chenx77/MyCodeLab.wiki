@@ -7,7 +7,13 @@ Welcome to the MyCodeLab wiki!
      my_machine:~/my_working_directory$ unzip opencv-3.0.0.zip</pre>
    * Fetch from the Git Repository<pre>
      my_machine:~/my_working_directory$ git clone https://github.com/Itseez/opencv.git</pre> 
-2. 
+2. Build with examples
+   <pre>
+   my_machine:~/my_working_directory$ cd opencv-3.0.0$
+   my_machine:~/my_working_directory/opencv-3.0.0$ cmake -DBUILD_EXAMPLES=ON
+   my_machine:~/my_working_directory/opencv-3.0.0$ make 
+   </pre>
+
 ### Screenshot with javaScript
 1. Install npm (package manager for Node.js)
    <pre>my_machine:~$sudo apt-get install npm</pre>
