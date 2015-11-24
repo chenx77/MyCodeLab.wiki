@@ -5,7 +5,6 @@ Welcome to the MyCodeLab wiki!
 1. Get OpenCV by either
    * Download from OpenCV [Installation in Linux ](http://sourceforge.net/projects/opencvlibrary/?source=typ_redirect) and unzip it as following, or<pre>
      my_machine:~/my_working_directory$ unzip opencv-3.0.0.zip</pre>
-<pre>
    * Fetch from the Git Repository<pre>
      my_machine:~/my_working_directory$ git clone https://github.com/Itseez/opencv.git</pre> 
 2. 
