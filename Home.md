@@ -1,6 +1,8 @@
 Welcome to the MyCodeLab wiki!
 ## Tips of Working Day 
 
+### OpenCV on Linux
+1. 
 ### Screenshot with javaScript
 1. Install npm (package manager for Node.js)
    <pre>my_machine:~$sudo apt-get install npm</pre>
