@@ -4,9 +4,10 @@ Welcome to the MyCodeLab wiki!
 ### OpenCV on Linux
 1. Get OpenCV by either
    * Download from OpenCV [Installation in Linux ](http://sourceforge.net/projects/opencvlibrary/?source=typ_redirect), or
-   * Fetch from the Git Repository<pre>
-    ~$ cd ~/<my_working_directory>
-    ~/<my_working_directory>$ git clone https://github.com/Itseez/opencv.git</pre>
+   * Fetch from the Git Repository
+
+    my_machine:~$ cd ~/<my_working_directory>
+    my_machine:~/<my_working_directory>$ git clone https://github.com/Itseez/opencv.git
 
 ### Screenshot with javaScript
 1. Install npm (package manager for Node.js)
