@@ -6,6 +6,8 @@ Welcome to the MyCodeLab wiki!
    * Download from OpenCV [Installation in Linux ](http://sourceforge.net/projects/opencvlibrary/?source=typ_redirect), or
    * Fetch from the Git Repository
  
+    user@my.server.name:~/GIT/project$ git push
+
     my_machine:~$ cd ~/my_working_directory
     my_machine:~/<my_working_directory>$ git clone https://github.com/Itseez/opencv.git
 
