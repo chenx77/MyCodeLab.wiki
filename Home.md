@@ -15,7 +15,9 @@ Welcome to the MyCodeLab wiki!
    </pre>
 
 3. Install to system<pre>
-      my_machine:~/my_working_directory/opencv-3.0.0$ sudo make install</pre>
+   my_machine:~/my_working_directory/opencv-3.0.0$ sudo make install</pre>
+
+4. [Using OpenCV 3 on Qt Creator 3.2 (Qt 5.3)](http://rodrigoberriel.com/2014/11/using-opencv-3-qt-creator-3-2-qt-5-3/)
 
 ### Screenshot with javaScript
 1. Install npm (package manager for Node.js)
