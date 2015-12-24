@@ -67,6 +67,12 @@ Then it's because your have wrong user and group permissions on your Git servers
     ......
     drwxr-xr-x 4 root root 4096 Nov 17 12:26 objects
 
+Do simply
+
+    $ sudo usermod -a -G git username
+
+Wrong solution was:
+
 The git repository has to be owned by the user and also his group. For example change the repository to be owned and grouped by git: 
 
     sudo chown -R git:/opt/git/project.git/
