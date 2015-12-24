@@ -21,7 +21,7 @@ Welcome to the MyCodeLab wiki!
 
 ### Screenshot with javaScript
 1. Install npm (package manager for Node.js)
-   <pre>my_machine:~$sudo apt-get install npm</pre>
+   <pre>my_machine:~$ sudo apt-get install npm</pre>
 
 2. Install Grunt CLI
    <pre>my_machine:~/GIT$ npm sudo install -g grunt-cli uglify-js</pre>
