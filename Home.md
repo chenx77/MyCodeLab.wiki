@@ -40,6 +40,12 @@ Welcome to the MyCodeLab wiki!
 
 ### GIT server
 
+**Mount remote Samba file system**
+Remote smb file system can be mounted as local file system
+
+    user@my.server.name:~$ sudo apt-get install smbfs (or 'cifs-utils' in recent Linux distribution like Ubuntu 14.04 LTS)
+    user@my.server.name:~$ sudo mount -t cifs //my_samba_share_point/usb1 /mnt/samba --verbose -o user=<username>,dom=<domain_name>
+
 **SSH service**
 
 SSH service should be running if your want git server to work. This can be checked by running __service__ as below:
