@@ -40,6 +40,13 @@ Welcome to the MyCodeLab wiki!
 
 ### GIT server
 
+**Mirror repository**
+
+    user@my.server.name:~$ git init --bare url_new_repository.git
+    user@my.server.name:~$ git clone url_old_repository.git
+    user@my.server.name:~$ cd url_old_repository
+    user@my.server.name:~$ git push --mirror url_new_repository.git
+
 **Mount remote Samba file system**
 
 Remote smb file system can be mounted as local file system
