@@ -41,6 +41,7 @@ Welcome to the MyCodeLab wiki!
 ### GIT server
 
 **Mount remote Samba file system**
+
 Remote smb file system can be mounted as local file system
 
     user@my.server.name:~$ sudo apt-get install smbfs (or 'cifs-utils' in recent Linux distribution like Ubuntu 14.04 LTS)
