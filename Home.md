@@ -47,7 +47,11 @@ Remote smb file system can be mounted as local file system
     user@my.server.name:~$ sudo apt-get install smbfs (or 'cifs-utils' in recent Linux distribution like Ubuntu 14.04 LTS)
     user@my.server.name:~$ sudo mount -t cifs //my_samba_share_point/usb1 /mnt/samba --verbose -o user=<username>,dom=<domain_name>
 
-Without step 1, you will see <pre>mount: unknown filesystem type 'smbfs'</pre> or <pre>mount: wrong fs type, bad option, bad superblock on</pre>
+Without step 1, you will see <code>mount: unknown filesystem type 'smbfs'</code> or <pre>mount: wrong fs type, bad option, bad superblock on</pre>
+
+Now you are able to use Samba share point as a normal git repository, e.g.,:
+
+    user@my.server.name:~$ git clone git@my.server.name:/mnt/samba/git/my_project.git
 
 **SSH service**
 
