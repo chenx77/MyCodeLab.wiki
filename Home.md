@@ -226,6 +226,9 @@ Merge without commit, diff partially
     $ git stash drop
     Dropped refs/stash@{0} (af8e52107299a8829a1c0389223fad0f98d9a707)
 
+    $ git stash apply
+    Recover removed 
+
 **Amend** the commit message
 
     $ git commit --amend -m "New commit message"
