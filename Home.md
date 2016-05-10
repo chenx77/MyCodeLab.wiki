@@ -98,7 +98,12 @@ Wrong solution was:
 
 The git repository has to be owned by the user and also his group. For example change the repository to be owned and grouped by git: 
 
-    sudo chown -R git:/opt/git/project.git/
+    sudo chown -R git:/home/git/project.git/
+
+and change access rights as:
+
+    sudo chmod -R ug+w /home/git/project.git
+    sudo chown -R git:git /home/git/project.git
 
 You should get:
 
