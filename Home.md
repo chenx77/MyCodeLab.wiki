@@ -131,6 +131,13 @@ Then push the new branch onto the new empty repository:
 
     $ git push <new-repo> split:master
 
+**Add subtree** and keep commit log
+
+    $ git subtree add --prefix=sub-path [--squash] git.site/sub-path.git master
+
+You can omit the --squash flag, but doing so will increase the number
+of commits that are included in your local repository.
+
 #### Branch
 
 **Rename** a remote branch as following won't work:
