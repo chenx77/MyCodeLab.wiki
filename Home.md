@@ -133,6 +133,7 @@ Then push the new branch onto the new empty repository:
 
 **Add subtree** and keep commit log
 
+    $ <go to existing git location>
     $ git subtree add --prefix=sub-path [--squash] git.site/sub-path.git master
 
 You can omit the --squash flag, but doing so will increase the number
