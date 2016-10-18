@@ -112,6 +112,25 @@ You should get:
     drwxr-sr-x 4 git git 4096 Nov 18 16:17 objects
 
 ### GIT client
+#### Subtree
+**Extract a subtree**
+       Suppose you have a source directory with many files and subdirectories,
+       and you want to extract the lib directory to its own git project.
+       Here’s a short way to do it:
+
+       First, make the new repository wherever you want:
+
+           $ <go to the new location>
+           $ git init --bare
+
+       Back in your original directory:
+
+           $ git subtree split --prefix=lib --annotate="(split)" -b split
+
+       Then push the new branch onto the new empty repository:
+
+           $ git push <new-repo> split:master
+
 #### Branch
 
 **Rename** a remote branch as following won't work:
