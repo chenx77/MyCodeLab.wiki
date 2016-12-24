@@ -212,6 +212,7 @@ Merge without commit, diff partially
 
     $ git log -1 --format=%ai v0.21
 or
+
     $ git log --decorate
 
 **List** tag with messages
