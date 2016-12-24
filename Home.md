@@ -211,7 +211,9 @@ Merge without commit, diff partially
 **List** tag with time
 
     $ git log -1 --format=%ai v0.21
-or
+
+    $ git log --tags --simplify-by-decoration --pretty="format:%ci %d"
+or more beautifully
 
     $ git log --decorate
 
