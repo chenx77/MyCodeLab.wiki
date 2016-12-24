@@ -208,6 +208,10 @@ Merge without commit, diff partially
 
 #### Tag
 
+**List** tag with time
+
+    $ git log --decorate
+
 **List** tags with messages
 
     $ git tag [-l] -n
