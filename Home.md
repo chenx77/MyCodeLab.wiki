@@ -210,9 +210,11 @@ Merge without commit, diff partially
 
 **List** tag with time
 
+    $ git log -1 --format=%ai v0.21
+or
     $ git log --decorate
 
-**List** tags with messages
+**List** tag with messages
 
     $ git tag [-l] -n
 
