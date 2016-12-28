@@ -212,10 +212,11 @@ Merge without commit, diff partially
 
     $ git log -1 --format=%ai v0.21
 
-    $ git log --tags --simplify-by-decoration --pretty="format:%ci %d"
-or more beautifully
+    $ git log --tags --simplify-by-decoration --pretty="format:%ci %d %s"
 
     $ git log --decorate
+
+more --pretty="format:" https://git-scm.com/docs/pretty-formats
 
 **List** tag with messages
 
