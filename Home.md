@@ -274,11 +274,8 @@ more --pretty="format:" https://git-scm.com/docs/pretty-formats
 **Amend** the commit message
 
     $ git commit --amend -m "New commit message"
-    $ git push --force-with-lease
-
-then sync to remote
-
-    $git push <remote> <branch> --force
+    $ git push --force-with-lease (sync to remote, or)
+    $ git push --force <remote> <branch>
 
 **One line log**
 
