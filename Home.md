@@ -229,7 +229,6 @@ more --pretty="format:" https://git-scm.com/docs/pretty-formats
 **Amend** an old tag message
 
     $ git tag <tag name> -f -m '<new message>'
-    $ git push --force-with-lease
 
 **Delete** a remote tag
 
@@ -275,6 +274,7 @@ more --pretty="format:" https://git-scm.com/docs/pretty-formats
 **Amend** the commit message
 
     $ git commit --amend -m "New commit message"
+    $ git push --force-with-lease
 
 then sync to remote
 
