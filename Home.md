@@ -114,7 +114,7 @@ You should get:
 ### GIT client
 
 #### Reset Url
-    $ git remote set-url origin chenx@84.248.202.180:/home/git/Experiments.git
+    $ git remote set-url origin chenx@111.222.333.444:/home/git/Experiments.git
 
 #### Subtree
 **Extract a subtree**
