@@ -112,6 +112,10 @@ You should get:
     drwxr-sr-x 4 git git 4096 Nov 18 16:17 objects
 
 ### GIT client
+
+#### Reset Url
+    $ git remote set-url origin chenx@84.248.202.180:/home/git/Experiments.git
+
 #### Subtree
 **Extract a subtree**
 Suppose you have a source directory with many files and subdirectories,
