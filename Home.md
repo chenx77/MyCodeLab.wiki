@@ -282,6 +282,7 @@ more --pretty="format:" https://git-scm.com/docs/pretty-formats
     $ git push --force <remote> <branch>
 
 **Delete** a pushed commit
+
     $ git reset --hard <sha1-commit-ID>
 
 If you already pushed it, you will need to do a force push to get rid of it...
