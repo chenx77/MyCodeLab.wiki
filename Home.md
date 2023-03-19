@@ -245,7 +245,7 @@ more --pretty="format:" https://git-scm.com/docs/pretty-formats
 
 **Describe** tag with commits since last tag
 
-    $ git describe [--tags --long]
+    $ git describe [--tags] --long
 
     v2.5-0-deadbeef
     ^    ^ ^
@@ -264,7 +264,7 @@ more --pretty="format:" https://git-scm.com/docs/pretty-formats
     To git@xxx.com:yyyyyyyy/zzzzzz.git
     * [new tag]         v0.65 -> v0.65
 
-**When the tag already exists on remote**
+**Force to update** already existing tag on remote
 
     $ git push -f --tags
     Enumerating objects: 3, done.
