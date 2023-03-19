@@ -239,6 +239,10 @@ more --pretty="format:" https://git-scm.com/docs/pretty-formats
     $ git tag -d v0.5
     $ git push origin :refs/tags/v0.5
 
+**Tag an old commit**
+ 
+    $ git tag -a v1.2 9fceb02 -m "Message here"
+
 **Describe** tag with commits since last tag
 
     $ git describe [--tags --long]
