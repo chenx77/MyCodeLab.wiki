@@ -260,6 +260,20 @@ more --pretty="format:" https://git-scm.com/docs/pretty-formats
     To git@xxx.com:yyyyyyyy/zzzzzz.git
     * [new tag]         v0.65 -> v0.65
 
+**When the tag already exists on remote**
+
+    $ git push -f --tags
+    Enumerating objects: 3, done.
+    Counting objects: 100% (3/3), done.
+    Delta compression using up to 4 threads
+    Compressing objects: 100% (3/3), done.
+    Writing objects: 100% (3/3), 502 bytes | 27.00 KiB/s, done.
+    Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
+    To https://github.com/my_deposit/xyz.git
+     + f71bdc1...a24e3f6 v2.0.0 -> v2.0.0 (forced update)
+     + e60688e...0ee40d6 v2.1.0 -> v2.1.0 (forced update)
+     + 9c51629...2ef85c6 v2.9.0 -> v2.9.0 (forced update)
+
 #### Miscellaneous
 
 **Stash**
