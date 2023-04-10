@@ -1,6 +1,10 @@
 Welcome to the MyCodeLab wiki!
 ## Tips of Working Day 
 
+### Linux/Terminal cmd
+1. Turn running process into background
+Ctrl+z, br
+ 
 ### OpenCV on Linux
 1. Get OpenCV by either
    * Download from OpenCV [Installation in Linux ](http://sourceforge.net/projects/opencvlibrary/?source=typ_redirect) and unzip it as following, or<pre>
