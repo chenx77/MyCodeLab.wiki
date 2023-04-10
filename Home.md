@@ -3,7 +3,7 @@ Welcome to the MyCodeLab wiki!
 
 ### Linux/Terminal cmd
 1. Turn running process into background
-Ctrl+z, br
+   * Ctrl+z --> bg
  
 ### OpenCV on Linux
 1. Get OpenCV by either
