@@ -4,7 +4,15 @@ Welcome to the MyCodeLab wiki!
 ### Linux/Terminal cmd
 1. Turn running process into background
    * Ctrl+z --> bg
- 
+2. Bring it back to foreground
+   * fg
+3. Send it to background (optional)
+   * bg
+4. List multiple running (bg) processes
+   * jobs
+   * fg %<job_number>
+   * fg %1
+
 ### OpenCV on Linux
 1. Get OpenCV by either
    * Download from OpenCV [Installation in Linux ](http://sourceforge.net/projects/opencvlibrary/?source=typ_redirect) and unzip it as following, or<pre>
