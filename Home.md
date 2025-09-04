@@ -4,10 +4,6 @@ Welcome to the MyCodeLab wiki!
 ### Linux/Bash Terminal cmd
 1. Bring running process background/foreground or stop
 
-**Mirror repository**
-
-    user@my.server.name:~$ git init --bare url_new_repository.git
-
    * Bring to background
 
     $ Ctrl+z --> bg
@@ -30,7 +26,7 @@ Welcome to the MyCodeLab wiki!
 
 2. Divert error message away
 
-    $ ... 2>/dev/null
+    $ 2>/dev/null
 
 ### OpenCV on Linux
 1. Get OpenCV by either
