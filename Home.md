@@ -3,8 +3,7 @@ Welcome to the MyCodeLab wiki!
 
 ### Linux/Terminal cmd
 1. Bring running process background/foreground or stop
-   * Bring to background<pre>
-     $ Ctrl+z --> bg</pre>
+   * Bring to background<pre>$Ctrl+z --> bg</pre>
    * Bring it background to foreground<pre>
      $ fg</pre>
    * Send it to background again<pre>
