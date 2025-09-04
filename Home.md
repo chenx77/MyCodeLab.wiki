@@ -3,6 +3,10 @@ Welcome to the MyCodeLab wiki!
 
 ### Linux/Bash Terminal cmd
 1. Bring running process background/foreground or stop
+**Mirror repository**
+
+    user@my.server.name:~$ git init --bare url_new_repository.git
+
    * Bring to background
    $ Ctrl+z --> bg
    * Bring it background to foreground<pre>
