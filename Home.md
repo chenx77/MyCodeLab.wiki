@@ -3,7 +3,7 @@ Welcome to the MyCodeLab wiki!
 
 ### Linux/Bash Terminal cmd
 1. Bring running process background/foreground or stop
-   ## Bring to background
+   #### Bring to background
      $ Ctrl+z --> bg
    * Bring it background to foreground<pre>
      $ fg</pre>
