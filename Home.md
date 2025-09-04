@@ -7,7 +7,7 @@ Welcome to the MyCodeLab wiki!
      $ Ctrl+z --> bg</pre>
    - Bring it background to foreground<pre>
      $ fg</pre>
-   # Send it to background again<pre>
+   . Send it to background again<pre>
      $ bg</pre>
    = List multiple running background processes & id<pre>
      $ jobs -l</pre>
