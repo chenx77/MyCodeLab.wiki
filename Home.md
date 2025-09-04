@@ -11,7 +11,7 @@ Welcome to the MyCodeLab wiki!
 4. List multiple running (bg) processes
    * jobs -l
    * Then bring a specific job to the foreground<pre>
-     my_machine:~/my_working_directory$ fg %<job_number>, e.g., fg %1</pre>
+   my_machine:~/my_working_directory$ fg %<job_number>, e.g., fg %1</pre>
 
 ### OpenCV on Linux
 1. Get OpenCV by either
