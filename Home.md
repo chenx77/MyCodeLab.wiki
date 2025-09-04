@@ -13,7 +13,7 @@ Welcome to the MyCodeLab wiki!
     $ Ctrl+z --> bg
 
    * Bring it background to foreground<pre>
-     $ fg</pre>
+    $ fg</pre>
    * Send it to background again<pre>
      $ bg</pre>
    * List multiple running background processes with pid<pre>
