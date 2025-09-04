@@ -1,7 +1,7 @@
 Welcome to the MyCodeLab wiki!
 ## Tips of Working Day 
 
-### Linux/Terminal cmd
+### Linux/Bash Terminal cmd
 1. Bring running process background/foreground or stop
    * Bring to background<pre>
      $ Ctrl+z --> bg</pre>
@@ -13,7 +13,8 @@ Welcome to the MyCodeLab wiki!
      $ jobs -l</pre>
    * Then bring a specific job to the foreground<pre>
      $ fg %<job_number>, e.g., fg %1</pre>
-
+2. Divert error message away
+   * <pre> ... 2>/dev/null</pre>
 ### OpenCV on Linux
 1. Get OpenCV by either
    * Download from OpenCV [Installation in Linux ](http://sourceforge.net/projects/opencvlibrary/?source=typ_redirect) and unzip it as following, or<pre>
