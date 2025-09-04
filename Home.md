@@ -9,7 +9,7 @@ Welcome to the MyCodeLab wiki!
      $ fg</pre>
    * Send it to background again<pre>
      $ bg</pre>
-   + List multiple running background processes & id<pre>
+   ^ List multiple running background processes & id<pre>
      $ jobs -l</pre>
    * Then bring a specific job to the foreground<pre>
      $ fg %<job_number>, e.g., fg %1</pre>
