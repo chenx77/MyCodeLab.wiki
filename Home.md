@@ -20,9 +20,9 @@ Welcome to the MyCodeLab wiki!
 
     $ bg
 
-   * List multiple running background processes with pid<pre>
+   * List multiple running background processes with pid
 
-    $ jobs -l</pre>
+    $ jobs -l
    * Then bring a specific job to the foreground<pre>
      $ fg %<job_number>, e.g., fg %1</pre>
 2. Divert error message away
