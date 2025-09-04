@@ -16,7 +16,7 @@ Welcome to the MyCodeLab wiki!
 
     $ bg
 
-   * List multiple running background processes with pid
+      * List multiple running background processes with pid
 
     $ jobs -l
 
