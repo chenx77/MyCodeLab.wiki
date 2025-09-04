@@ -26,7 +26,7 @@ Welcome to the MyCodeLab wiki!
 
 **Divert error message away**
 
-    $ 2>/dev/null
+    $ ... 2>/dev/null
 
 ### OpenCV on Linux
 1. Get OpenCV by either
