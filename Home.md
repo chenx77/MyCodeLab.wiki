@@ -17,6 +17,7 @@ Welcome to the MyCodeLab wiki!
     $ fg
 
    * Send it to background again
+
     $ bg
 
    * List multiple running background processes with pid<pre>
