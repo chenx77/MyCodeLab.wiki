@@ -8,11 +8,11 @@ Welcome to the MyCodeLab wiki!
 
     $ Ctrl+z --> bg
 
-   * Bring it background to foreground
+    * Bring it background to foreground
 
-    ``$ fg
+    $ fg
 
-   * Send it to background again
+     * Send it to background again
 
     $ bg
 
