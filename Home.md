@@ -2,7 +2,7 @@ Welcome to the MyCodeLab wiki!
 ## Tips of Working Day 
 
 ### Linux/Bash Terminal cmd
-**1 Bring running process background/foreground or stop**
+1. Bring running process background/foreground or stop
 
    * Bring to background
 
