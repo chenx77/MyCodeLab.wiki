@@ -10,7 +10,7 @@ Welcome to the MyCodeLab wiki!
 
 **Bring to background**
 
-   $ Ctrl+z --> bg
+    $ Ctrl+z --> bg
 
    * Bring it background to foreground<pre>
      $ fg</pre>
