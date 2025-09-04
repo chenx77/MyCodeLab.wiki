@@ -8,15 +8,15 @@ Welcome to the MyCodeLab wiki!
 
     $ Ctrl+z --> bg
 
-    * Bring it background to foreground
+   * Bring it background to foreground
 
     $ fg
 
-     * Send it to background again
+   * Send it to background again
 
     $ bg
 
-      * List multiple running background processes with pid
+   * List multiple running background processes with pid
 
     $ jobs -l
 
