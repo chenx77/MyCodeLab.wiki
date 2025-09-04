@@ -6,15 +6,15 @@ Welcome to the MyCodeLab wiki!
 
    * Bring to background
 
-    $ Ctrl+z --> bg
+      $ Ctrl+z --> bg
 
    * Bring it background to foreground
 
-    $ fg
+       $ fg
 
    * Send it to background again
 
-    $ bg
+        $ bg
 
    * List multiple running background processes with pid
 
