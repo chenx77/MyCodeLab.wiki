@@ -25,10 +25,13 @@ Welcome to the MyCodeLab wiki!
     $ jobs -l
 
    * Then bring a specific job to the foreground
+
     $ fg %<job_number>, e.g., fg %1
 
 2. Divert error message away
-   * <pre> ... 2>/dev/null</pre>
+
+    $ ... 2>/dev/null
+
 ### OpenCV on Linux
 1. Get OpenCV by either
    * Download from OpenCV [Installation in Linux ](http://sourceforge.net/projects/opencvlibrary/?source=typ_redirect) and unzip it as following, or<pre>
