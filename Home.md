@@ -31,7 +31,7 @@ Welcome to the MyCodeLab wiki!
 ### OpenCV on Linux
 1. Get OpenCV by either
    * Download from OpenCV [Installation in Linux ](http://sourceforge.net/projects/opencvlibrary/?source=typ_redirect) and unzip it as following, or
-    my_machine:~/my_working_directory$ unzip opencv-3.0.0.zip
+       my_machine:~/my_working_directory$ unzip opencv-3.0.0.zip
    * Fetch from the Git Repository<pre>
      my_machine:~/my_working_directory$ git clone https://github.com/Itseez/opencv.git</pre> 
 2. Build with examples
