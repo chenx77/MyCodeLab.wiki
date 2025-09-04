@@ -2,16 +2,17 @@ Welcome to the MyCodeLab wiki!
 ## Tips of Working Day 
 
 ### Linux/Terminal cmd
-1. Turn running process into background
-   * Ctrl+z --> bg
-2. Bring it back to foreground
-   * fg
-3. Send it to background (optional)
-   * bg
-4. List multiple running (bg) processes
-   * jobs -l
+1. Bring running process background/foreground or stop
+   * Bring to background<pre>
+     $ Ctrl+z --> bg</pre>
+   * Bring it background to foreground<pre>
+     $ fg</pre>
+   * Send it to background again<pre>
+     $ bg</pre>
+   * List multiple running background processes & id<pre>
+     $ jobs -l</pre>
    * Then bring a specific job to the foreground<pre>
-     my_machine:~/my_working_directory$ fg %<job_number>, e.g., fg %1</pre>
+     $ fg %<job_number>, e.g., fg %1</pre>
 
 ### OpenCV on Linux
 1. Get OpenCV by either
