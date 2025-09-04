@@ -2,11 +2,11 @@ Welcome to the MyCodeLab wiki!
 ## Tips of Working Day 
 
 ### Linux/Bash Terminal cmd
-**Bring running process background/foreground or stop**
+**1 Bring running process background/foreground or stop**
 
    * Bring to background
 
-    > $ Ctrl+z --> bg
+    $ Ctrl+z --> bg
 
    * Bring it background to foreground
 
@@ -24,7 +24,7 @@ Welcome to the MyCodeLab wiki!
 
     $ fg %<job_number>, e.g., fg %1
 
-**Divert error message away**
+**2 Divert error message away**
 
     $ ... 2>/dev/null
 
