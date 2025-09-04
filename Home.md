@@ -18,6 +18,7 @@ Welcome to the MyCodeLab wiki!
 
    * Send it to background again
     $ bg
+
    * List multiple running background processes with pid<pre>
      $ jobs -l</pre>
    * Then bring a specific job to the foreground<pre>
