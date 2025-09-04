@@ -9,6 +9,7 @@ Welcome to the MyCodeLab wiki!
     user@my.server.name:~$ git init --bare url_new_repository.git
 
 **Bring to background**
+
    $ Ctrl+z --> bg
 
    * Bring it background to foreground<pre>
