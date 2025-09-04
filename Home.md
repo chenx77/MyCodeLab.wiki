@@ -23,8 +23,10 @@ Welcome to the MyCodeLab wiki!
    * List multiple running background processes with pid
 
     $ jobs -l
-   * Then bring a specific job to the foreground<pre>
-     $ fg %<job_number>, e.g., fg %1</pre>
+
+   * Then bring a specific job to the foreground
+    $ fg %<job_number>, e.g., fg %1
+
 2. Divert error message away
    * <pre> ... 2>/dev/null</pre>
 ### OpenCV on Linux
