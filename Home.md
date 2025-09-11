@@ -28,6 +28,10 @@ Welcome to the MyCodeLab wiki!
 
     $ ... 2>/dev/null
 
+**3. List files with size**
+
+    $ ls -l [--block-size=K|M|G|etc] {can be MB (10^6 bytes) or MiB (2^20 bytes)}
+
 ### OpenCV on Linux
 1. Get OpenCV by either
    * Download from OpenCV [Installation in Linux ](http://sourceforge.net/projects/opencvlibrary/?source=typ_redirect) and unzip it as following, or<pre>
