@@ -180,6 +180,13 @@ Disable Compression Temporarily
 
 > This helps Git avoid overloading your system during push.
 
+Check Remote Health
+> Sometimes the remote itself is corrupted. If you control the remote (e.g., a bare repo on a server), run:
+
+    $ git fsck --full
+
+> on the remote to verify its integrity.
+
 #### Reset Url
     $ git remote set-url origin user@111.222.333.444:/home/git/Tester.git
 
