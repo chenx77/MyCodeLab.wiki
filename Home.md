@@ -170,6 +170,16 @@ Clone a Fresh Copy
 > * Copy your changes from the old repo to the new one.
 > * Commit and push from the new repo.
 
+Disable Compression Temporarily
+> If the issue is memory-related (common on low-RAM systems), reduce Git's memory usage:
+
+    $ git config --global pack.threads 1
+    $ git config --global pack.windowMemory 100m
+    $ git config --global pack.packSizeLimit 100m
+    $ git config --global pack.deltaCacheSize 100m
+
+> This helps Git avoid overloading your system during push.
+
 #### Reset Url
     $ git remote set-url origin user@111.222.333.444:/home/git/Tester.git
 
