@@ -146,9 +146,12 @@ You should get:
 
 #### In case of failed to push
 1. Run a Git Integrity Check
+
     $ git fsck --full
+
 2. Try to Repair the Repository
 > Delete the corrupted pack file (be cautious):
+
     $ rm .git/objects/pack/pack-228c67329cc0b971816e93f728e0d99a2985215e.*
 
 #### Reset Url
