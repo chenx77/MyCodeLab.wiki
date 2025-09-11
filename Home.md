@@ -162,8 +162,13 @@ Try to Repair the Repository
 > This repacks all objects and removes unreachable ones.
 
 Clone a Fresh Copy
-
+> If the corruption persists:
+* Clone the repo to a new directory:
     $ git clone https://github.com/chenx77/MicroCode.git new-repo
+
+* Copy your changes from the old repo to the new one.
+
+* Commit and push from the new repo.
 
 #### Reset Url
     $ git remote set-url origin user@111.222.333.444:/home/git/Tester.git
