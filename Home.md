@@ -32,6 +32,38 @@ Welcome to the MyCodeLab wiki!
 
     $ ls -l [--block-size=K|M|G|etc] {can be MB (10^6 bytes) or MiB (2^20 bytes)}
 
+**4. File check flags**
+
+<html>
+<body>
+<!--StartFragment--><h3>Bash File Test Operators Table</h3><div><div>
+-? Flag | Criteria Checked | Description
+-- | -- | --
+-e | Exists | True if the file or directory exists.
+-f | Regular file | True if it exists and is a regular file (not a directory or device).
+-d | Directory | True if it exists and is a directory.
+-h | Symbolic link | True if it exists and is a symbolic link.
+-L | Symbolic link | Same as -h, but also checks if it resolves to a valid target.
+-b | Block device | True if it exists and is a block special file (e.g., hard drive).
+-c | Character device | True if it exists and is a character special file (e.g., keyboard).
+-p | Named pipe | True if it exists and is a FIFO (named pipe).
+-S | Socket | True if it exists and is a socket.
+-s | Non-zero size | True if it exists and its size is greater than zero.
+-t | Terminal | True if the file descriptor is associated with a terminal. Often used as if [ -t 0 ] to check if stdin is a terminal.
+-r | Readable | True if the file exists and is readable by the current user.
+-w | Writable | True if the file exists and is writable by the current user.
+-x | Executable | True if the file exists and is executable by the current user.
+-g | SGID bit | True if the file has the set-group-ID permission.
+-u | SUID bit | True if the file has the set-user-ID permission.
+-k | Sticky bit | True if the sticky bit is set (mostly used on directories).
+-O | Owned by user | True if the file is owned by the current user.
+-G | Owned by group | True if the file is owned by the same group as the current user.
+-N | Modified | True if the file was modified since it was last read.
+
+</div></div><!--EndFragment-->
+</body>
+</html>
+
 ### OpenCV on Linux
 1. Get OpenCV by either
    * Download from OpenCV [Installation in Linux ](http://sourceforge.net/projects/opencvlibrary/?source=typ_redirect) and unzip it as following, or<pre>
