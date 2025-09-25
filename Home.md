@@ -33,10 +33,7 @@ Welcome to the MyCodeLab wiki!
     $ ls -l [--block-size=K|M|G|etc] {can be MB (10^6 bytes) or MiB (2^20 bytes)}
 
 **4. File check flags**
-
-<html>
-<body>
-<!--StartFragment--><h3>Bash File Test Operators Table</h3><div><div>
+Bash File Test Operators Table
 -? Flag | Criteria Checked | Description
 -- | -- | --
 -e | Exists | True if the file or directory exists.
@@ -59,10 +56,6 @@ Welcome to the MyCodeLab wiki!
 -O | Owned by user | True if the file is owned by the current user.
 -G | Owned by group | True if the file is owned by the same group as the current user.
 -N | Modified | True if the file was modified since it was last read.
-
-</div></div><!--EndFragment-->
-</body>
-</html>
 
 ### OpenCV on Linux
 1. Get OpenCV by either
