@@ -32,7 +32,7 @@ Welcome to the MyCodeLab wiki!
 
     $ ls -l [--block-size=K|M|G|etc] {can be MB (10^6 bytes) or MiB (2^20 bytes)}
 
-**4. Bash File Test Operators Table**
+**4. Bash File Tests**
 
     $ if [ -? file_or_path ]
 
