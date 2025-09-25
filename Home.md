@@ -34,6 +34,8 @@ Welcome to the MyCodeLab wiki!
 
 **4. Bash File Test Operators Table**
 
+    $ if [ -? file_or_path ]
+
 -? Flag | Criteria Checked | Description
 -- | -- | --
 -e | Exists | True if the file or directory exists.
