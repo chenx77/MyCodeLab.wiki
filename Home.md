@@ -58,8 +58,8 @@ Welcome to the MyCodeLab wiki!
 -O | Owned by user | True if the file is owned by the current user.
 -G | Owned by group | True if the file is owned by the same group as the current user.
 -N | Modified | True if the file was modified since it was last read.
--z | Zero size | True if the file zero volume.
--n | Empty | True if the filename is empty.
+-z | Zero length string | True if the length of string filename is Zero.
+-n | Not empty string | True if the string length of filename is Not empty.
 
 ### OpenCV on Linux
 1. Get OpenCV by either
