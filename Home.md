@@ -60,6 +60,7 @@ Welcome to the MyCodeLab wiki!
 -N | Modified | True if the file was modified since it was last read.
 -z | Zero length string | True if the length of string filename is Zero.
 -n | Not empty string | True if the string length of filename is Not empty.
+-v | Variable set | To check if a variable is set.
 
 ### OpenCV on Linux
 1. Get OpenCV by either
