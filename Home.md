@@ -174,6 +174,10 @@ You should get:
 
 ### GIT client
 
+#### Show history of a file
+
+    $ git log -p -- path/to/file
+
 #### In case of failed to push
 Run a Git Integrity Check
 
