@@ -177,6 +177,16 @@ You should get:
 #### Show history of a file
 
     $ git log -p -- path/to/file
+View author of each line
+    $ git blame -- path/to/file
+View all modifications of a commit
+    $ git show <hash>
+Compare two commit 
+    $ git diff <hash 1> <hash 2> -- <path/to/file>
+
+<!--EndFragment-->
+</body>
+</html>
 
 #### In case of failed to push
 Run a Git Integrity Check
